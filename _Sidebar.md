@@ -1,11 +1,11 @@
 **[Home](.)**
 
 **About**
-* What is ontology?
+* What is an ontology?
 * What is OWL?
 * What is a labeled property graph?
 * What is Neo4J?
-* Why?
+* Why translating?
 * How is OWL translated into a labeled property graph?
 
 **Interface**
