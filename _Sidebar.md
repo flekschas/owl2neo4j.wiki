@@ -1,4 +1,4 @@
-**[⌂Home](.)**
+**[Home](.)**
 
 **About**
 * What is ontology?
