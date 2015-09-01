@@ -1,4 +1,4 @@
-[Home](../) ▸ [Wiki](Home) ▸ [[Application]] ▸ **Installation**
+[Home](../) ▸ [Wiki](./) ▸ [[Application]] ▸ **Installation**
 
 ---
 
