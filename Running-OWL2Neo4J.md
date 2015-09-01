@@ -43,7 +43,13 @@ Import OWL into Neo4J as a labeled property graph.
 By default the OWLAPI XML loader has a 64,000 triple limit. To increase the limit and being able to import larger ontologies start `Owl2Neo4J.jar` with `DentityExpansionLimit=<LARGE_NUMBER>` flag like so:
 
 ```
-$ java -jar -DentityExpansionLimit=10000000 ./build/libs/Owl2Neo4J.jar -o extra-large-pizza.owl -n "Extra Large Pizza Ontology" -a elpo -s http://localhost:7474 -u neo4j -p neo4j
+$ java -jar -DentityExpansionLimit=10000000 ./build/libs/Owl2Neo4J.jar \
+    -o extra-large-pizza.owl \
+    -n "Extra Large Pizza Ontology" \
+    -a elpo \
+    -s http://localhost:7474 \
+    -u neo4j \
+    -p neo4j
 ```
 
 [neo4j]:http://neo4j.com/
