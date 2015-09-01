@@ -15,8 +15,18 @@ Example:
 Object properties describe the relationship between two individuals of some classes. Thinking of graphs object properties describe the connectivity and thus are translated into a relationship between two nodes. The relationship's name follows node's name schema, hence being the local name prefixed with the ontology's abbreviation or prefix.
 
 Example:
-OWL: http://toast.brot/belag#Wurst http://www.w3.org/2000/01/rdf-schema#subClassOf http://www.w3.org/2002/07/owl#Thing
-Neo4J: (belag:Wurst) -[`rdfs:subClassOf`]-> (owl:Thing)
+
+OWL: 
+
+````
+http://toast.brot/belag#Wurst http://www.w3.org/2000/01/rdf-schema#subClassOf http://www.w3.org/2002/07/owl#Thing
+```
+
+Neo4J:
+
+```
+(belag:Wurst) -[`rdfs:subClassOf`]-> (owl:Thing)
+```
 
 #### Data Properties
 
