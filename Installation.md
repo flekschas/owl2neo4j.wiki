@@ -4,7 +4,7 @@
 
 #### Requirements
 
-* [Java RE 7](jre7)
+* [Java RE 7][jre7]
 * [Gradle](gradle)
 
 #### Installation
