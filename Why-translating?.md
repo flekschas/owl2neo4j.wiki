@@ -1,4 +1,4 @@
-# Why translating OWL into a labeled property graph?
+> [Wiki](Home) ▸ [[About]] ▸ **Why translating?**
 
 * [Graph visualization](#neo4js-graph-visualization)
 
