@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[About]] ▸ **Why translating?**
+[Home](../) ▸ [Wiki](./) ▸ [[About]] ▸ **Why translating?**
 
 ---
 
