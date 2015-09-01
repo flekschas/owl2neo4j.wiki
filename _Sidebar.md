@@ -8,5 +8,6 @@
 * [[Why translating?]]
 * [[How is OWL translated into a labeled property graph?]]
 
-**Interface**
+**Application**
+* [[Installation]]
 * [[Running OWL2Neo4J]]
