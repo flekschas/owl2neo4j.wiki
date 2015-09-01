@@ -4,8 +4,8 @@
 
 #### Requirements
 
-* [Neo4J](neo4j) up and running
-* An [OWL](owl) ontology
+* [Neo4J][neo4j] up and running
+* An [OWL][owl] ontology
 
 #### Import an ontology
 
