@@ -1,3 +1,3 @@
-# OWL 2 Neo4J
+# Wiki
 
-OWL2Neo4J is a java-based command-line tool to convert a OWL ontology into Neo4J's labeled property graph.
+Welcome to the Wiki of OWL2Neo4J, a java-based command-line tool to convert a OWL ontology into Neo4J's labeled property graph.
