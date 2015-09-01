@@ -52,5 +52,5 @@ $ java -jar -DentityExpansionLimit=10000000 ./build/libs/Owl2Neo4J.jar \
     -p neo4j
 ```
 
-[neo4j]:http://neo4j.com/
-[owl]:www.w3.org/2004/OWL/
+[neo4j]: http://neo4j.com/
+[owl]: www.w3.org/2004/OWL/
