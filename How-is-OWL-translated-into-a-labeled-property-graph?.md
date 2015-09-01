@@ -1,0 +1,35 @@
+[Home](../) ▸ [Wiki](./) ▸ [[About]] ▸ **How is OWL translated into a labeled property graph?**
+
+---
+
+### Translation
+
+#### Classes
+
+URI-based classes are translated into a node and labeled with the string _Class_ and the ontology abbreviation or prefix. The node stores two properties _name_ and _uri_. The _name_ corresponds to the class's local name prefixed with the ontology's abbreviation. The _uri_ simply stores the class's uri and is used as a unique identifier.
+
+Example:
+
+#### Object Properties
+
+Object properties describe the relationship between two individuals of some classes. Thinking of graphs object properties describe the connectivity and thus are translated into a relationship between two nodes. The relationship's name follows node's name schema, hence being the local name prefixed with the ontology's abbreviation or prefix.
+
+Example:
+OWL: http://toast.brot/belag#Wurst http://www.w3.org/2000/01/rdf-schema#subClassOf http://www.w3.org/2002/07/owl#Thing
+Neo4J: (belag:Wurst) -[`rdfs:subClassOf`]-> (owl:Thing)
+
+#### Data Properties
+
+Data properties associate literals to a class. In Neo4J we add data properties as properties of nodes.
+
+Example:
+OWL: http://toast.brot/belag#Wurst http://www.w3.org/2000/01/rdf-schema#label 'Wurst'
+Neo4J: (belag:Wurst {`rdfs:label`:'Wurst'})
+
+#### Individuals
+
+What about individuals? As of this writing _Owl2Neo4J_ doesn't support individuals. The rational is that individual represent kind of end points in an ontology. I.e. if we have a class of _countries_ an individual could be _Germany_ or the _United States of America_. While individuals make sense in some contexts, they are rarely or almost not used in bio-ontologies as they are not extensible and extensibility is an important property of most concepts in bioscience. Even though some concepts might seem to have proven to truly represent reality, no one can known for sure. Thus, utilising classes instead of individuals provides more freedom for later adjustments.
+
+### Constraints
+
+A number of constraints are applied to Neo4J in order to keep the data consistent and clean. 
