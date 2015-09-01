@@ -1,6 +1,6 @@
 **[Home](../)**
 
-**[Wiki](.)**
+**[Wiki](./)**
 
 **About**
 * [[What is an ontology?]]
