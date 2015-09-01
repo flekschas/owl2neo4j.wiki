@@ -16,3 +16,6 @@ $ ./build.sh
 ```
 
 **Note:** If you run into an issue with unzipping the libs run `sudo ./build.sh` or change the permissions in `libs/`
+
+[gradle]:https://gradle.org/
+[jre7]:http://www.oracle.com/technetwork/java/javase/downloads/jre7-downloads-1880261.html
