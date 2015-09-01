@@ -1,4 +1,4 @@
-[Wiki](Home) ▸ [[Application]] ▸ **Running OWL2Neo4J**
+[Home](../) ▸ [Wiki](./) ▸ [[Application]] ▸ **Running OWL2Neo4J**
 
 ---
 
