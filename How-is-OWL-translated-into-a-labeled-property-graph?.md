@@ -6,9 +6,23 @@
 
 #### Classes
 
-URI-based classes are translated into a node and labeled with the string _Class_ and the ontology abbreviation or prefix. The node stores two properties _name_ and _uri_. The _name_ corresponds to the class's local name prefixed with the ontology's abbreviation. The _uri_ simply stores the class's uri and is used as a unique identifier.
+URI-based classes are translated into a node, labeled with the string _Class_ and the ontology abbreviation or prefix. The node stores two mandatory properties _name and _uri_. The _name_ corresponds to the class's local name prefixed with the ontology's abbreviation. For OWL the local name ideally refers to the string followed after the hash character `#`. For OWL-translated OBO ontologies the local name refers to local ID and the ID space is used as the prefix [Ref][oboIdPolicy]. The _uri_ simply stores the class's uri and is used as a unique identifier.
 
 **Example:**
+
+OWL:
+
+```
+http://www.w3.org/2002/07/owl#Thing
+http://purl.obolibrary.org/obo/BTO_0002295
+```
+
+Neo4J:
+
+```
+(Class:owl {name: 'owl:Thing', uri: 'http://www.w3.org/2002/07/owl#Thing'})
+(Class:bto {name: 'bto:0002295', uri: 'http://purl.obolibrary.org/obo/BTO_0002295'})
+```
 
 #### Object Properties
 
@@ -79,3 +93,5 @@ A number of constraints are applied in order to keep the data consistent and cle
 **Properties:**
 
 - Property keys are by default unique
+
+[oboIdPolicy]: http://www.obofoundry.org/id-policy.shtml
