@@ -1,8 +1,4 @@
-> [Home](../) ▸ [Wiki](./) ▸ [[About]] ▸ **Why translating?**
-
----
-
-* [Graph visualization](#neo4js-graph-visualization)
+[Home](../) ▸ [Wiki](./) ▸ [[About]] ▸ **Why translating?**
 
 ---
 
