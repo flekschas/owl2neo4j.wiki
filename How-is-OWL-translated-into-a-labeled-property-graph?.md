@@ -33,8 +33,17 @@ Neo4J:
 Data properties associate literals to a class. In Neo4J we add data properties as properties of nodes.
 
 Example:
-OWL: http://toast.brot/belag#Wurst http://www.w3.org/2000/01/rdf-schema#label 'Wurst'
-Neo4J: (belag:Wurst {`rdfs:label`:'Wurst'})
+OWL:
+
+```
+http://toast.brot/belag#Wurst http://www.w3.org/2000/01/rdf-schema#label 'Wurst'
+```
+
+Neo4J:
+
+```
+(belag:Wurst {`rdfs:label`:'Wurst'})
+```
 
 #### Individuals
 
