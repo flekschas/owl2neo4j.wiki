@@ -2,7 +2,7 @@
 
 ---
 
-### Translation
+# Translation
 
 #### Classes
 
@@ -50,6 +50,32 @@ Neo4J:
 
 What about individuals? As of this writing _Owl2Neo4J_ doesn't support individuals. The rational is that individual represent kind of end points in an ontology. I.e. if we have a class of _countries_ an individual could be _Germany_ or the _United States of America_. While individuals make sense in some contexts, they are rarely or almost not used in bio-ontologies as they are not extensible and extensibility is an important property of most concepts in bioscience. Even though some concepts might seem to have proven to truly represent reality, no one can known for sure. Thus, utilising classes instead of individuals provides more freedom for later adjustments.
 
-### Constraints
+#### Meta data
 
-A number of constraints are applied to Neo4J in order to keep the data consistent and clean. 
+**Ontology node:**
+
+In order to be able to store certain meta data related to ontologies like the version, download location, format etc., the tool creates an extra node labelled with _Ontology_. Each nodes holds the four properties:
+
+- name _(Arbitrary name to identify )_
+- uri _(URI of the ontology)_
+- rdfs:label _(Full name of the ontology)_
+- acronym _(Usually the commonly known prefix)_
+
+# Constraints
+
+A number of constraints are applied in order to keep the data consistent and clean. Note that all unique properties are indexed as well.
+
+**Nodes:**
+
+- Class.name is indexed
+- Class.uri must be unique
+- Ontology.name must be unique
+- Ontology.uri must be unique
+
+**Relationships (Edges):**
+
+- Relationship types are by default unique
+
+**Properties:**
+
+- Property keys are by default unique
