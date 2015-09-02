@@ -8,13 +8,13 @@
 
 URI-based classes are translated into a node and labeled with the string _Class_ and the ontology abbreviation or prefix. The node stores two properties _name_ and _uri_. The _name_ corresponds to the class's local name prefixed with the ontology's abbreviation. The _uri_ simply stores the class's uri and is used as a unique identifier.
 
-Example:
+**Example:**
 
 #### Object Properties
 
 Object properties describe the relationship between two individuals of some classes. Thinking of graphs object properties describe the connectivity and thus are translated into a relationship between two nodes. The relationship's name follows node's name schema, hence being the local name prefixed with the ontology's abbreviation or prefix.
 
-Example:
+**Example:**
 
 OWL: 
 
@@ -32,7 +32,8 @@ Neo4J:
 
 Data properties associate literals to a class. In Neo4J we add data properties as properties of nodes.
 
-Example:
+**Example:**
+
 OWL:
 
 ```
