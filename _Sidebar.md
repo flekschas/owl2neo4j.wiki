@@ -13,3 +13,4 @@
 **Application**
 * [[Installation]]
 * [[Running OWL2Neo4J]]
+* [[Batch Imports]]
